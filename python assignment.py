@@ -4,7 +4,7 @@ import json
 
 student_name = "ROHITH S"
 unique_id = "42130705" 
-mqtt_topic = f"home/{Rohith}-2025/sensor"
+mqtt_topic = f"home/{ROHITH S}-2025/sensor"
 
 # --- CONNECT TO BROKER ---
 client = mqtt.Client()
@@ -33,3 +33,4 @@ while True:
     # Wait for 5 seconds before sending again
 
     time.sleep(5)
+
